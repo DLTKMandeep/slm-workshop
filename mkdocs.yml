@@ -1,0 +1,72 @@
+site_name: Production SLM Inference Workshop
+site_description: A 10-day live workshop on deploying, scaling, securing and operating a small language model on a GPU fleet.
+site_url: https://dltkmandeep.github.io/slm-workshop/
+repo_url: https://github.com/DLTKMandeep/slm-workshop
+repo_name: DLTKMandeep/slm-workshop
+edit_uri: edit/main/docs/
+
+theme:
+  name: material
+  language: en
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: teal
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      accent: teal
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+  features:
+    - navigation.instant
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - toc.follow
+    - search.highlight
+    - search.suggest
+    - content.code.copy
+
+nav:
+  - Home: index.md
+  - Get ready:
+      - Day 0 homework: day0.md
+      - Windows guide: windows.md
+  - The workshop:
+      - Agenda: agenda.md
+      - Daily plans: daily-plans.md
+      - Teams and topics: teams.md
+  - Labs:
+      - Mac participant guide: guide.md
+      - Deployment runbook: runbook.md
+      - Team checklist: checklist.md
+
+markdown_extensions:
+  - tables
+  - admonition
+  - attr_list
+  - md_in_html
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - pymdownx.arithmatex:
+      generic: true
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+
+extra_javascript:
+  - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js
