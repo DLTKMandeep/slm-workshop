@@ -46,6 +46,11 @@ nav:
       - Mac participant guide: guide.md
       - Deployment runbook: runbook.md
       - Team checklist: checklist.md
+  - Cloud deployment:
+      - Overview: cloud.md
+      - Google Cloud (GKE): cloud-gcp.md
+      - AWS (EKS): cloud-aws.md
+      - Azure (AKS): cloud-azure.md
 
 markdown_extensions:
   - tables

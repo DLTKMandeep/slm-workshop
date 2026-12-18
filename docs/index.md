@@ -33,6 +33,7 @@ Over ten evening sessions we deploy one small language model on a GPU fleet and 
 | [Deployment runbook](runbook.md) | The 10 steps to put the model on Kubernetes, plus the go-live checklist |
 | [Team checklist](checklist.md) | Tick off each day's tasks |
 | [Teams](teams.md) | Groups, research topics and presentation days |
+| [Cloud deployment](cloud.md) | Run the service on your own GCP, AWS or Azure account |
 | [Workshop deck](assets/SLM-Inference-Workshop-Deck.pptx) | The concept slides, as a PowerPoint download |
 
 ## Getting help
