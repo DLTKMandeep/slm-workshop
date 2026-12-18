@@ -9,7 +9,8 @@ Over ten evening sessions we deploy one small language model on a GPU fleet and 
 1. **Do the [Day 0 homework](day0.md)** before kickoff. On Windows, use the [Windows guide](windows.md) for setup.
 2. **Check your team and topics** on the [Teams](teams.md) page.
 3. **Skim the [Agenda](agenda.md)** so you know where each day fits.
-4. **Keep the [Mac participant guide](guide.md)** (or the [Windows guide](windows.md)) open during labs: every lab is there step by step.
+4. **Download the [workshop deck](assets/SLM-Inference-Workshop-Deck.pptx)** (PowerPoint, 146 slides): every term defined, explained and tied to a use case. Read the part that matches each day's topic.
+5. **Keep the [Mac participant guide](guide.md)** (or the [Windows guide](windows.md)) open during labs: every lab is there step by step.
 
 ## What we build
 
@@ -32,6 +33,7 @@ Over ten evening sessions we deploy one small language model on a GPU fleet and 
 | [Deployment runbook](runbook.md) | The 10 steps to put the model on Kubernetes, plus the go-live checklist |
 | [Team checklist](checklist.md) | Tick off each day's tasks |
 | [Teams](teams.md) | Groups, research topics and presentation days |
+| [Workshop deck](assets/SLM-Inference-Workshop-Deck.pptx) | The concept slides, as a PowerPoint download |
 
 ## Getting help
 
